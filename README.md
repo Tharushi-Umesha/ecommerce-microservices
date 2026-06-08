@@ -55,3 +55,24 @@ docker compose up -d
 | PUT | /api/orders/{id}/status | Update order status | Yes |
 
 ## Project Structure
+ecommerce-microservices/
+├── user-service/
+│   ├── src/main/java/com/ecom/user_service/
+│   │   ├── controller/
+│   │   ├── service/
+│   │   ├── repository/
+│   │   ├── model/
+│   │   ├── dto/
+│   │   └── security/
+│   └── docker-compose.yml
+└── order-service/
+└── src/main/java/com/ecom/order_service/
+├── controller/
+├── service/
+├── repository/
+├── model/
+├── dto/
+└── security/
+
+## Author
+Umesha Mahipala — [GitHub](https://github.com/Tharushi-Umesha)
